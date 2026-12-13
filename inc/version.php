@@ -5,16 +5,16 @@
 define( 'MUDBALL_NAME', 'mudball-0.6' );
 define( 'MUDBALL_CODE', 'mudball' );
 
-//define( 'MUDBALL_VERSION', '0.6.2341' );
+//define( 'MUDBALL_VERSION', '0.6.2343' );
 define( 'MUDBALL_VERSION_MAJOR', 0 );
 define( 'MUDBALL_VERSION_MINOR', 6 );
-define( 'MUDBALL_VERSION_PATCH', 2341 );
+define( 'MUDBALL_VERSION_PATCH', 2343 );
 
 define(
   'MUDBALL_SVN_DATE',
-  '$Date: 2026-12-09 02:51:40 +1100 (Wed, 09 Dec 2026) $'
+  '$Date: 2026-12-13 12:05:38 +1100 (Sun, 13 Dec 2026) $'
 );
-define( 'MUDBALL_SVN_REVISION', '$Revision: 166369582 $' );
+define( 'MUDBALL_SVN_REVISION', '$Revision: 159066943 $' );
 define( 'MUDBALL_SVN_AUTHOR', '$Author: jj5 $' );
 
-define( 'MUDBALL_GIT_DATE', '2026-12-09 02:51:40 +1100 (Wed, 09 Dec 2026)' );
+define( 'MUDBALL_GIT_DATE', '2026-12-13 12:05:38 +1100 (Sun, 13 Dec 2026)' );
